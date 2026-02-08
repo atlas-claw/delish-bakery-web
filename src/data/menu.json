@@ -1,0 +1,368 @@
+[
+  {
+    "category": "Navidad",
+    "name": "Nacatamal de Pollo",
+    "description": "Elaborado con harina de almendra, harina de maíz, aceite d e oliva, vegetales, pollo. Son bajos en carbohidratos y grasa.",
+    "price": 155
+  },
+  {
+    "category": "Desayuna Delish",
+    "name": "Avocado Toast",
+    "description": "Deliciosa tostada con nuestro pan de harina de almendra lib re de azúcar, gluten y lactosa. Acompañada de aguacate, t…",
+    "price": 120
+  },
+  {
+    "category": "Navidad",
+    "name": "Nacatamal de Cerdo",
+    "description": "Elaborado con harina de almendra, harina de maíz, aceite d e oliva, vegetales, cerdo. Son bajos en carbohidratos y grasa.",
+    "price": 155
+  },
+  {
+    "category": "Desayuna Delish",
+    "name": "Avocado Egg Toast",
+    "description": "Deliciosa tostada con nuestro pan de harina de almendra lib re de azúcar, gluten y lactosa. Acompañada de aguacate, t…",
+    "price": 135
+  },
+  {
+    "category": "Desayuna Delish",
+    "name": "Yogurt Bowl",
+    "description": "Delicioso Yogur, granola sugar y gluten free acompañado de 2 frutas de temporada.",
+    "price": 160
+  },
+  {
+    "category": "Desayuna Delish",
+    "name": "Waffle Keto",
+    "description": "Elaborado con harina de almendra, acompañado con frutas de temporada y miel de tu preferencia.",
+    "price": 150
+  },
+  {
+    "category": "Salado",
+    "name": "Wrap de Pavo - Keto",
+    "description": "Queso provolone, jamón de pavo, lechuga, tomate, aguacat e y salsa de cilantro. Todo dentro de una deliciosa tortilla de…",
+    "price": 285
+  },
+  {
+    "category": "Salado",
+    "name": "Wrap de pollo - Keto",
+    "description": "Queso provolone, pollo empanizado con pan masa madre , l echuga, tomate, aguacate y salsa de cilantro. Todo dentro …",
+    "price": 285
+  },
+  {
+    "category": "Salado",
+    "name": "Breakfast Sandwich",
+    "description": "Huevo, jamón y queso cheddar entre 2 rebanadas de pan ke to.",
+    "price": 205
+  },
+  {
+    "category": "Salado",
+    "name": "Tostada Dulce",
+    "description": "Elaborada con pan de masa madre libre de azúcar, gluten y l actosa. Puedes elegir tu mantequilla y fruta favorita.",
+    "price": 120
+  },
+  {
+    "category": "Salado",
+    "name": "Wrap de Falafel",
+    "description": "Tomate, lechuga, falafel, cebolla, queso feta y salsa de tahini. Todo dentro de una deliciosa tortilla de harina de almendra…",
+    "price": 280
+  },
+  {
+    "category": "Salado",
+    "name": "Napoleon Sandwich - Keto",
+    "description": "Delicioso sándwich elaborado con pan tipo brioche de alme ndra keto. Queso provolone, jamón de pavo, chile morrón, c…",
+    "price": 365
+  },
+  {
+    "category": "Salado",
+    "name": "Veggie Sandwich - Keto",
+    "description": "Delicioso sándwich elaborado con pan tipo brioche de alme ndra keto. Queso provolone, chile morrón, cebolla roja, agua…",
+    "price": 300
+  },
+  {
+    "category": "Salado",
+    "name": "Jamón - Libre de Gluten",
+    "description": "Salsa de tomate natural preparada con aceite de oliva, ques o mozzarella y jamón virginia (libre de gluten). Base de pizz…",
+    "price": 295
+  },
+  {
+    "category": "Salado",
+    "name": "Parma - Libre de Gluten",
+    "description": "Salsa de tomate natural preparada con aceite de oliva, ques o mozzarella, arúgula, prosciutto y queso parmesano. Base …",
+    "price": 330
+  },
+  {
+    "category": "Salado",
+    "name": "Empanada de Pollo",
+    "description": "Elaborada con harina de tapioca, rellena de pollo, vegetales y un toque de aceite de oliva. NO CONTIENE LACTOSA",
+    "price": 135
+  },
+  {
+    "category": "Salado",
+    "name": "Empanada de Jamón y Queso",
+    "description": "Rellena de jamón virginia y queso. CONTIENE LACTOSA.",
+    "price": 125
+  },
+  {
+    "category": "Salado",
+    "name": "Margherita - Libre de gluten",
+    "description": "Salsa de tomate natural preparada con aceite de oliva, ques o mozzarella, tomate y albaha. Base de pizza elaborada co…",
+    "price": 295
+  },
+  {
+    "category": "Salado",
+    "name": "Pepperoni - Libre de Gluten",
+    "description": "Salsa de tomate natural preparada con aceite de oliva, ques o mozzarella y pepperoni (libre de gluten). Base de pizza ela…",
+    "price": 295
+  },
+  {
+    "category": "Salado",
+    "name": "Vegetariana - Libre de Gluten",
+    "description": "Pesto preparado con aceite de oliva, queso mozzarella, hong os frescos, berenjena, chile morrón y cebolla. Base elaborad…",
+    "price": 330
+  },
+  {
+    "category": "Salado",
+    "name": "Empanada de Espinaca",
+    "description": "Empanada rellena de espinaca y queso. CONTIENE LACTOSA",
+    "price": 125
+  },
+  {
+    "category": "Postres",
+    "name": "Tiramisù Keto - Porción",
+    "description": "Postre Italiano con sabor a café y cocoa. Bizcocho de almen dra libre de gluten y azúcar. Contiene lactosa.",
+    "price": 195
+  },
+  {
+    "category": "Postres",
+    "name": "Cheesecake de Dulce de Leche",
+    "description": "Porción de cheesecake cubierto con dulce de leche y nueces ; crust de harina de TAPIOCA libre de azúcar y gluten. Contie…",
+    "price": 185
+  },
+  {
+    "category": "Postres",
+    "name": "Cheesecake Vasco Keto - Porción",
+    "description": "Delicioso cheesecake cremoso libre de azúcar y gluten. Aco mpañado de tu topping favorito.",
+    "price": 220
+  },
+  {
+    "category": "Postres",
+    "name": "Mousse de Chocolate - Porción",
+    "description": "Base de crema de coco y cocoa. libre de azúcar, gluten, lact osa, caseína y huevo. lo puedes acompañar con topping de… Í",
+    "price": 180
+  },
+  {
+    "category": "Postres",
+    "name": "Cheesecake Frutos Rojos",
+    "description": "Cubierto con fresas, moras y arándanos; crust de harina de T APIOCA, libre de azúcar y gluten. Contiene lactosa.",
+    "price": 185
+  },
+  {
+    "category": "Postres",
+    "name": "Pastel de zanahoria keto - porción",
+    "description": "Elaborado con harina de almendra, leche de almendra; relle no y cubierto de crema de coco; libre de azúcar, gluten, lact…",
+    "price": 195
+  },
+  {
+    "category": "Postres",
+    "name": "Mousse de Coco Keto - Vegano",
+    "description": "Base de crema de coco. libre de azúcar, gluten, lactosa, case ína y huevo. lo puedes acompañar con topping de frutos roj… Í",
+    "price": 160
+  },
+  {
+    "category": "Postres",
+    "name": "Pastel de Doble Chocolate - Porción",
+    "description": "Harina de almendra, cacao 100%, monk fruit. libre de azúcar, gluten, lactosa, caseína. frosting de chocolate",
+    "price": 220
+  },
+  {
+    "category": "Postres",
+    "name": "Vasco de Chocolate Keto - Porción",
+    "description": "Base de queso crema y cocoa, con textura cremosa, endulza do con monk fruit. libre de azúcar y gluten.",
+    "price": 225
+  },
+  {
+    "category": "Pasteles Enteros",
+    "name": "Pastel de Zanahoria Keto",
+    "description": "Elaborado con harina de almendra, leche de almendra; relle no y cubierto de crema de coco; libre de azúcar, gluten, lact…",
+    "price": 800
+  },
+  {
+    "category": "Pasteles Enteros",
+    "name": "Cheesecake Vasco Keto",
+    "description": "Delicioso cheesecake cremoso libre de azúcar y gluten. Aco mpañado de tu topping favorito. Se encarga con 1-2 días d…",
+    "price": 700
+  },
+  {
+    "category": "Pasteles Enteros",
+    "name": "Pastel de Vainilla tipo Cumpleaños",
+    "description": "Elaborado con harina de almendra, relleno de dulce de leche. Libre de azúcar & glu ten. CONTIENE LACTOSA. Los pasteles se encargan con 1-2 días de anticipación.",
+    "price": 800
+  },
+  {
+    "category": "Pasteles Enteros",
+    "name": "Pastel de Chocolate Keto",
+    "description": "Elaborado con harina de almendra, leche de almendra; relle no y cubierto con dulce de leche; libre de azúcar, gluten y la…",
+    "price": 750
+  },
+  {
+    "category": "Pasteles Enteros",
+    "name": "Pastel de Chocolate tipo Cumpleaños",
+    "description": "Elaborado con harina de almendra, relleno de dulce de leche y cubierto con lustre de chocolate. Libre de azúcar & gluten.…",
+    "price": 800
+  },
+  {
+    "category": "Pasteles Enteros",
+    "name": "Layer Cake Keto",
+    "description": "Pastel de vainilla elaborado con harina de almendra, relleno de crema batida y frutos rojos. Libre de azúcar y gluten. Con…",
+    "price": 800
+  },
+  {
+    "category": "Pasteles Enteros",
+    "name": "Pastel de Fresas Sugar Free & gluten",
+    "description": "Elaborado con harina de almendra, relleno de crema batida y fresas. Libre de azúcar & gluten. CONTIENE LACTOSA. Los p…",
+    "price": 800
+  },
+  {
+    "category": "Pasteles Enteros",
+    "name": "Cheesecake vasco de Chocolate Keto",
+    "description": "Libre de azúcar y gluten. Elaborado a base de queso crema. No contiene harinas ni lleva topping. Lo puede encargar co…",
+    "price": 720
+  },
+  {
+    "category": "Panadería y Tortillas",
+    "name": "Pan Molde Keto",
+    "description": "Elaborado con harina de almendra integral. Libre de azúcar, gluten y lactosa.",
+    "price": 355
+  },
+  {
+    "category": "Panadería y Tortillas",
+    "name": "Bollitos Keto",
+    "description": "Elaborados con harina de almendra integral. Libres de azúca r, gluten y lactosa.",
+    "price": 370
+  },
+  {
+    "category": "Panadería y Tortillas",
+    "name": "Pastel de Calabaza (10-12 personas)",
+    "description": "Elaborado con harina de almendra, libre de azúcar, gluten, c aseína y lactosa. Contiene NUECES. Se encarga con 1-2 días…",
+    "price": 1450
+  },
+  {
+    "category": "Panadería y Tortillas",
+    "name": "Tiramisú keto",
+    "description": "Postre Italiano con sabor a café y cocoa. Bizcocho de almen dra libre de gluten y azúcar. Contiene lactosa.",
+    "price": 750
+  },
+  {
+    "category": "Panadería y Tortillas",
+    "name": "Tortillas Keto",
+    "description": "Elaboradas con harina de almendra integral. Libres de azúca r, gluten y lactosa.",
+    "price": 225
+  },
+  {
+    "category": "Panadería y Tortillas",
+    "name": "Pan Brioche Keto",
+    "description": "Elaborado con harina de almendra. Libre de azúcar, gluten y l actosa.",
+    "price": 390
+  },
+  {
+    "category": "Panadería y Tortillas",
+    "name": "Pan Para Hot Dog Keto",
+    "description": "Elaborado con harina de almendra. Libre de azúcar, gluten y l actosa.",
+    "price": 390
+  },
+  {
+    "category": "Congelados",
+    "name": "Gelato Light - Vegano De Vainilla",
+    "description": "Delicioso gelato vegano elaborado con leche de almendra li bre de azúcar, gluten y lactosa. Contiene aceite de coco",
+    "price": 405
+  },
+  {
+    "category": "Congelados",
+    "name": "Gelato de Vainilla Keto",
+    "description": "Delicioso gelato keto libre de azúcar y gluten. Elaborado con l eche de almendra.y crema de leche. Endulzado con monkfr…",
+    "price": 430
+  },
+  {
+    "category": "Congelados",
+    "name": "Gelato de Fresas con crema Keto",
+    "description": "Delicioso gelato keto libre de azúcar y gluten. Elaborado con l eche de almendra.y crema de leche. Endulzado con monkfr…",
+    "price": 430
+  },
+  {
+    "category": "Congelados",
+    "name": "Gelato Light - Vegano De Chocolate",
+    "description": "Delicioso gelato vegano elaborado con leche de almendra li bre de azúcar, gluten y lactosa.",
+    "price": 405
+  },
+  {
+    "category": "Congelados",
+    "name": "Gelato de Chocolate keto",
+    "description": "Delicioso gelato keto libre de azúcar y gluten. Elaborado con l eche de almendra.y crema de leche. Endulzado con monkfr…",
+    "price": 430
+  },
+  {
+    "category": "Congelados",
+    "name": "Waffles Keto Congelados(copy)",
+    "description": "Paquete de 6 waffles congelados. Elaborados con harina y le che de almendra.",
+    "price": 360
+  },
+  {
+    "category": "Galletas y Más...",
+    "name": "Chilenas Keto",
+    "description": "Chilenas elaboradas con harina de almendra y relleno de du lce de leche sugar free. Libres de azúcar y gluten.",
+    "price": 270
+  },
+  {
+    "category": "Galletas y Más...",
+    "name": "Galleta Chocochip Keto",
+    "description": "Galleta elaborada con harina de almendra con chispas de c hocolate. Libre de gluten azúcar y lactosa.",
+    "price": 80
+  },
+  {
+    "category": "Bebidas",
+    "name": "Pepsi sin Azúcar 355 ml.",
+    "description": "",
+    "price": 30
+  },
+  {
+    "category": "Bebidas",
+    "name": "Té lipton zero - Sabor limón",
+    "description": "",
+    "price": 40
+  },
+  {
+    "category": "Bebidas",
+    "name": "Brownies Keto",
+    "description": "Brownies libres de azúcar, gluten y lactosa. Elaborados con h arina de tapioca y endulzados con monk fruit. Cubiertos co…",
+    "price": 150
+  },
+  {
+    "category": "Bebidas",
+    "name": "Galleta de Almendra Keto",
+    "description": "Galleta elaborada con harina de almendra, libre de gluten, a zúcar y lactosa.",
+    "price": 80
+  },
+  {
+    "category": "Bebidas",
+    "name": "Té lipton zero - Sabor Durazno",
+    "description": "",
+    "price": 40
+  },
+  {
+    "category": "Bebidas",
+    "name": "Agua con Gas Sparkling Mineral",
+    "description": "",
+    "price": 50
+  },
+  {
+    "category": "Bebidas",
+    "name": "Hazelnut Latte Frío 16 onz.",
+    "description": "Exquisita bebida fría con la combinación perfecta entre tu le che favorita, el sabor de la avellana y café de palo cosecha…",
+    "price": 145
+  },
+  {
+    "category": "Bebidas",
+    "name": "Salted Caramel Latte Frío 16 onz.",
+    "description": "Exquisita bebida fría con la combinación perfecta entre tu le che favorita, el sabor del caramelo y café de palo cosechad…",
+    "price": 145
+  }
+]
